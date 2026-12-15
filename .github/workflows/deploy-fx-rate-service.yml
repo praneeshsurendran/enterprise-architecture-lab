@@ -33,7 +33,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  AWS_REGION: us-west-1
+  AWS_REGION: ap-southeast-2
   STAGE: prod
 
 defaults:
